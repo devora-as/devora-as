@@ -1,7 +1,7 @@
 <!-- Banner eller logo øverst -->
-<p align="center">
+<!--<p align="center">
   <img src="https://devora.no/wp-content/uploads/2024/08/devora-logo-dark.png" alt="Devora AS" width="300">
-</p>
+</p> -->
 
 # 👋 Velkommen til Devora AS på GitHub
 
@@ -10,10 +10,10 @@
 ---
 
 ## 🚀 Hva vi gjør
-- 🖥 **Webutvikling** – WordPress, WooCommerce, Next.js, React, Headless CMS
-- 🔗 **Integrasjoner** – ERP, regnskapssystemer, API-er, betalingsløsninger
+- 🖥 **Webutvikling** – WordPress, WooCommerce, Sanity, Laravel, Python, Next.js, React, Headless CMS
+- 🔗 **Integrasjoner** – ERP, regnskapssystemer, WMS, BankID, API-er, betalingsløsninger
 - ⚙ **Automatisering** – n8n, AI, prosessoptimalisering
-- 📈 **SEO & ytelse** – Teknisk SEO, hastighetsoptimalisering, universell utforming
+- 📈 **SEO & ytelse** – Teknisk SEO, hastighetsoptimalisering, universell utforming (WCAG)
 - 💡 **Rådgivning** – Digital strategi, prosjektledelse, arkitektur
 
 ---
